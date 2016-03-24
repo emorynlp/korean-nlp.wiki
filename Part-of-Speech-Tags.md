@@ -47,6 +47,8 @@ Kaist
 
 Penn
 * `VX`: auxiliary predicate - 있, 하
+* `CO`: copula - 이
+
 
 
 ## CONJ: Coordinating Conjunction
@@ -151,13 +153,10 @@ Penn
 ## PUNCT: punctuation
 
 Kaist
-* `sd`:
-* `sf`:
-* `sl`:
-* `sp`:
-* `sr`:
-* `su`:
-* `sy`:
+* `sd`: -
+* `sf`: . ? !
+* `sp`: , :
+* `sy`: 
 
 Penn
 * `SCM`:
@@ -174,7 +173,9 @@ Penn
 ## SYM: symbol
 
 Kaist
-* ?
+* `sl`: left quote
+* `sr`: right quote
+* `su`: symbols - $ %
 
 Penn
 * `SLQ`:
@@ -189,7 +190,6 @@ Kaist
 
 Penn
 * `VV`: verb - 가, 먹
-* `CO`: copula - 이
 
 ## X: other
 
