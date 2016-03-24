@@ -96,11 +96,11 @@ Penn
 ## NUM: numeral
 
 Kaist
-* nnc`: cardinal numeral - 한/두(가지)
-* nno`: ordinal numeral - 1995(년), 첫째,몇째
+* `nnc`: cardinal numeral - 한/두(가지)
+* `nno`: ordinal numeral - 1995(년), 첫째,몇째
 
 Penn
-* NNU	Number	하나, 첫째, 세, 1, 20	NUM
+* `NNU`: 	Number	하나, 첫째, 세, 1, 20	NUM
 
 
 ## PART: particle
