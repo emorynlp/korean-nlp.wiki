@@ -100,7 +100,7 @@ Kaist
 * `nno`: ordinal numeral - 1995(년), 첫째,몇째
 
 Penn
-* `NNU`: 	Number	하나, 첫째, 세, 1, 20	NUM
+* `NNU`: Number	하나, 첫째, 세, 1, 20
 
 
 ## PART: particle
