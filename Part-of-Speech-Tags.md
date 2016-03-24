@@ -2,11 +2,11 @@
 
 Kaist
 * `paa`: attributive adjective - 기쁘(게), 새롭(게), 있/없(다)
-* `pad`: demonstrative adjective - 이러하(ㄴ), 그러하(ㄴ), 그러하/PAD+ㄴ/etm; 그러한/DAN
+* `mma`: attributive adnoun - 몇(개), 모든, 오랜, 옛
 
 Penn
 * `VJ`: adjective - 예쁘, 다르
-
+* `DAN`-1: adnominal - 새, 헌
 
 ## ADP: Adposition
 
@@ -24,7 +24,6 @@ Kaist
 Penn
 * `PCA`: case postposition - 이/가, 을/를, 의, 야
 * `PAD`: adverbial postposition - 에서, 로
-* `PCJ`: conjunctive postposition - 와, 과, 하고
 * `PAU`: auxiliary postposition - 만, 도, 는, 마저
 
 
@@ -53,23 +52,23 @@ Penn
 
 ## CONJ: Coordinating Conjunction
 
-Kasit
+Kaist
 * `jaj`: conjunctive case particle - 와,과
 * `jct`: comitative case particle - 하고
-* `ecc`: coordinate conjunction ending marker - (하)며, (않)고, (하면서)도
 
 Penn
 * `ADC`: conjunctive adverb - 그리고, 그러나, 및, 혹은
+* `PCJ`: conjunctive postposition - 와, 과, 하고
 
 
 ## DET: determiner
 
 Kaist
 * `mmd`: demonstrative adnoun - 그, 이, 어느, 어떤, 그런
-* `mma`: attributive adnoun - 몇(개), 모든, 오랜,옛
+* `pad`: demonstrative adjective - 이러하(ㄴ), 그러하(ㄴ), 그러하/PAD+ㄴ/etm; 그러한
 
 Penn
-* `DAN`: adnominal - 새, 헌, 그
+* `DAN`-2: adnominal - 그, 그러한
 
 ## INTJ: interjection
 
@@ -107,29 +106,28 @@ Penn
 ## PART: particle
 
 Kaist
-* `ecx`: auxiliary conjunction EM - (생각하)지 (않았다), (해결하)려고(하다)
 * `ef`: final EM
 * `ep`: pre-final EM
 * `etm`: adnominalizing EM - (생각+하/xsv+)ㄹ
 * `etn`: nominalizing EM - (제시+하/xsv+)ㅁ/+(으로/jca)
 * `xp`: prefix
-* `xsa`: adverb DS - (상당)히, (충분)히
 * `xsm`: adjective DS - (가능)하(다)
 * `xsn`: noun DS - 님, 들...
 * `xsv`: verb DS
 * `jxf`: final auxiliary - 요
 
+* `xsa`: adverb DS - (상당)히, (충분)히
+
 Penn
 * `EFN`: final ending - 는다, 니, 는지, 어라, 자, 구나
-* `ECS`: coordiate, subordinate, adverbial ending - 고, 므로, 게, 다고, 라고
-* `EAU`: auxiliary ending - 아, 게, 지, 고
+* `EPF`: pre-final ending - 었, 시, 겠
 * `EAN`: adnominal ending - 는/ㄴ
 * `ENM`: nominal ending - 기, 음
-* `EPF`: pre-final ending - 었, 시, 겠
+* `XPF`: prefix - 제, 각, 매
+* `XSJ`: adjectivization suffix - 스럽, 답, 하
 * `XSF`: suffix - 님, 들, 적
 * `XSV`: verbalization suffix - 하, 되, 시키
-* `XSJ`: adjectivization suffix - 스럽, 답, 하
-* `XPF`: prefix - 제, 각, 매
+* `EAU`: auxiliary ending - 아, 게, 지, 고
 
 
 ## PRON: pronoun
@@ -166,9 +164,12 @@ Penn
 
 Kaist
 * `eps`: subordinate conjunction EM - (연구 하/xsv+)더라(도/jxc), (쉽/paa+)게/ecs
+* `ecc`: coordinate conjunction ending marker - (하)며, (않)고, (하면서)도
+* `ecx`: auxiliary conjunction EM - (생각하)지 (않았다), (해결하)려고(하다)
 
 Penn
-* ?
+* `ECS`: coordiate, subordinate, adverbial ending - 고, 므로, 게, 다고, 라고
+
 
 ## SYM: symbol
 
