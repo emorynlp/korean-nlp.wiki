@@ -189,7 +189,7 @@ Kaist
 
 Penn
 * `VV`: verb - 가, 먹
-
+* `CO`: copula - 이
 
 ## X: other
 
@@ -198,5 +198,4 @@ Kaist
 
 Penn
 * `NFW`: foreign word - Clinton, computer
-* `CO`: copula - 이
 * `LST`: list - a., (b), 2,3,1, 가, 나, 
