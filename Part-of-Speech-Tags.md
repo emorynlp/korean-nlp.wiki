@@ -24,6 +24,7 @@ Kaist
 * `jxt`: topical auxiliary - only 은/는
 * `jcr`: quotative - (있다/이라/하다)고
 * `jxc`: common auxiliary - (으로/JCA+)부터/JXC, (속/ncn+에서/jca+)만/jxc, (세번씩)이나, (하/pvg+더라/ecs+)도/jcx
+* `jct`: comitative case particle - 하고
 
 Penn
 * `PCA`: case postposition - 이/가, 을/를, 의, 야
@@ -40,6 +41,8 @@ Notes
 * `jxt` = `PAU` with lexicon
 * `jcr` = `PAD` with lexicon
 * `jxc` = `PAU|PAD` with lexicon
+* `jct` = `PAD`
+
 
 ## ADV: Adverb
 
@@ -51,7 +54,7 @@ Penn
 * `ADV`: verbal or clausal adverb - 매우, 조용히, 제발
 
 Notes
-
+* `ADV` = `mag` and `mad`
 
 ## AUX: Auxiliary Verb
 
@@ -61,13 +64,13 @@ Kaist
 Penn
 * `VX`: auxiliary predicate - 있, 하
 
-
+Note
+* `VX` = `px`
 
 ## CONJ: Coordinating Conjunction
 
 Kaist
 * `jaj`: conjunctive case particle - 와,과
-* `jct`: comitative case particle - 하고
 * `maj`: conjunctive adverb - 하지만, 한편, 그리고, 그러나
 
 Penn
