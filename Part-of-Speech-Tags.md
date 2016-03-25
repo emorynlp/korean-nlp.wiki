@@ -42,11 +42,9 @@ Penn
 
 Kaist
 * `px`: auxiliary verb - 있(다), 보(다), 하(다), 않(다), 되(다)...
-* `jp`: predicative marker - 이 : (때문)이(다), (이러한 것)이(다)
 
 Penn
 * `VX`: auxiliary predicate - 있, 하
-* `CO`: copula - 이
 
 
 
@@ -188,9 +186,11 @@ Penn
 Kaist
 * `pvd`: demonstrative verb - 그러(기,기에,려면,면서,ㅁ으로서...)
 * `pvg`: general verb - 받(겠다), 떠나(다)
+* `jp`: predicative marker - 이 : (때문)이(다), (이러한 것)이(다)
 
 Penn
 * `VV`: verb - 가, 먹
+* `CO`: copula - 이
 
 ## X: other
 
