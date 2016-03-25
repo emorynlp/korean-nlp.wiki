@@ -8,6 +8,10 @@ Penn
 * `VJ`: adjective - 예쁘, 다르
 * `DAN`-1: adnominal - 새, 헌
 
+Notes
+* `paa` = `VJ`
+* `mma` = subset of `DAN` where the subset can be found from a lexicon
+
 ## ADP: Adposition
 
 Kaist
@@ -26,16 +30,27 @@ Penn
 * `PAD`: adverbial postposition - 에서, 로
 * `PAU`: auxiliary postposition - 만, 도, 는, 마저
 
+Notes
+* `jca` = `PAD`
+* `jcc` = `PCA` with comp-tag
+* `jcs` = `PCA` with subject-tag
+* `jco` = `PCA` with lexicon or object-tag
+* `jcm` = `PAN`
+* `icv` = `PCA` with lexicon
+* `jxt` = `PAU` with lexicon
+* `jcr` = `PAD` with lexicon
+* `jxc` = `PAU|PAD` with lexicon
 
 ## ADV: Adverb
 
 Kaist
-* `mag`: demonstrative adverb - 그대로, 앞서, 한창
-* `maj`: general adverb - 하지만, 한편, 그리고, 그러나
-* `mad`: conjunctive adverb - 이렇게, 그렇게, 아무리
+* `mag`: general adverb - 그대로, 앞서, 한창
+* `mad`: demonstrative adverb - 이렇게, 그렇게, 아무리
 
 Penn
 * `ADV`: verbal or clausal adverb - 매우, 조용히, 제발
+
+Notes
 
 
 ## AUX: Auxiliary Verb
@@ -53,6 +68,7 @@ Penn
 Kaist
 * `jaj`: conjunctive case particle - 와,과
 * `jct`: comitative case particle - 하고
+* `maj`: conjunctive adverb - 하지만, 한편, 그리고, 그러나
 
 Penn
 * `ADC`: conjunctive adverb - 그리고, 그러나, 및, 혹은
