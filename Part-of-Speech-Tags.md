@@ -78,6 +78,10 @@ Penn
 * `PCJ`: conjunctive postposition - 와, 과, 하고
 
 
+Note
+* `jaj` = `PCJ`
+* `maj` = `ADC`
+
 ## DET: determiner
 
 Kaist
