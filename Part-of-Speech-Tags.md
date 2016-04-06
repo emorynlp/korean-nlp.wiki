@@ -99,6 +99,8 @@ Kaist
 Penn
 * `IJ`: interjection - 아, 아이고
 
+Notes:
+* `ii` = `IJ`
 
 ## NOUN: noun
 
