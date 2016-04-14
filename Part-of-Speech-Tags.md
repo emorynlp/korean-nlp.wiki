@@ -77,7 +77,6 @@ Penn
 * `ADC`: conjunctive adverb - 그리고, 그러나, 및, 혹은
 * `PCJ`: conjunctive postposition - 와, 과, 하고
 
-
 Note
 * `jaj` = `PCJ`
 * `maj` = `ADC`
@@ -90,6 +89,9 @@ Kaist
 
 Penn
 * `DAN`-2: adnominal - 그, 그러한
+
+Note
+* `DAN`-2 = `mmd` + `pad`
 
 ## INTJ: interjection
 
@@ -115,6 +117,9 @@ Penn
 * `NNC`: common noun - 학교, 컴퓨터
 * `NNX`: dependent noun - 것, 등, 년, 달러
 
+Note
+* `NNX` = `nbn` + `nbu`
+* `NNC` = `ncn` + `ncpa` + `ncps`
 
 ## NUM: numeral
 
@@ -125,6 +130,8 @@ Kaist
 Penn
 * `NNU`: Number	하나, 첫째, 세, 1, 20
 
+Note
+* `NNU` = `nnc` + `nno`
 
 ## PART: particle
 
@@ -138,7 +145,6 @@ Kaist
 * `xsn`: noun DS - 님, 들...
 * `xsv`: verb DS
 * `jxf`: final auxiliary - 요
-
 * `xsa`: adverb DS - (상당)히, (충분)히
 
 Penn
@@ -152,6 +158,8 @@ Penn
 * `XSV`: verbalization suffix - 하, 되, 시키
 * `EAU`: auxiliary ending - 아, 게, 지, 고
 
+Note
+* `xsa`
 
 ## PRON: pronoun
 
