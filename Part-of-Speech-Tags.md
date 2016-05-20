@@ -146,6 +146,7 @@ Kaist
 * `xsv`: verb DS
 * `jxf`: final auxiliary - 요
 * `xsa`: adverb DS - (상당)히, (충분)히
+* `ecx`: auxiliary conjunction EM - (생각하)지 (않았다), (해결하)려고(하다)
 
 Penn
 * `EFN`: final ending - 는다, 니, 는지, 어라, 자, 구나
@@ -159,7 +160,9 @@ Penn
 * `EAU`: auxiliary ending - 아, 게, 지, 고
 
 Note
-* `xsa`
+* `xsa`: concatenate and make it `ADV`
+* `jxf` = `요|만/PAU`
+* `EAU` = `ecx`
 
 ## PRON: pronoun
 
@@ -170,6 +173,9 @@ Kaist
 Penn
 * `NPN`: pronoun - 그, 이것, 무엇
 
+Note
+* `NPN` = `npd` + `npp`
+* Check out for the case of `내/npp`
 
 ## PROPN: proper noun
 
@@ -179,40 +185,53 @@ Kaist
 Penn
 * `NPR`: proper noun - 한국, 클린톤
 
+Note
+* `PPR` = `nq`
+
 ## PUNCT: punctuation
 
 Kaist
 * `sd`: -
-* `sf`: . ? !
 * `sp`: , :
-* `sy`: 
+* `sf`: . ? !
+* `sl`: left quote
+* `sr`: right quote
 
 Penn
-* `SCM`:
-* `SFN`: punctuation - , . ! ?
+* `SCM`: ,
+* `SFN`: . ! ?
+* `SLQ`: ( {
+* `SRQ`: ) }
+
+Note
+* `SCM` = `sp`
+* `SFN` = `sf`
+* `SLQ` = `sl`
+* `SRQ` = `sr`
+* Separate `SSY` for `sd` if possible; otherwise, `sd` = `SSY`
 
 ## SCONJ: subordinating conjunction
 
 Kaist
 * `eps`: subordinate conjunction EM - (연구 하/xsv+)더라(도/jxc), (쉽/paa+)게/ecs
 * `ecc`: coordinate conjunction ending marker - (하)며, (않)고, (하면서)도
-* `ecx`: auxiliary conjunction EM - (생각하)지 (않았다), (해결하)려고(하다)
 
 Penn
 * `ECS`: coordiate, subordinate, adverbial ending - 고, 므로, 게, 다고, 라고
 
+Note
+* `ECS` = `eps` + `ecc`
 
 ## SYM: symbol
 
 Kaist
-* `sl`: left quote
-* `sr`: right quote
 * `su`: symbols - $ %
 
 Penn
-* `SLQ`:
-* `SRQ`:
-* `SSY`: symbols - $ % ( )
+* `SSY`: symbols - $ %
+
+Note
+* `SSY` = `su`
 
 ## VERB: verb
 
@@ -225,6 +244,10 @@ Penn
 * `VV`: verb - 가, 먹
 * `CO`: copula - 이
 
+Note
+* `VV` = `pvd` + `pvg`
+* `CO` = `jp`
+
 ## X: other
 
 Kaist
@@ -233,3 +256,6 @@ Kaist
 Penn
 * `NFW`: foreign word - Clinton, computer
 * `LST`: list - a., (b), 2,3,1, 가, 나, 
+
+Note
+* `NFW` = `f`
