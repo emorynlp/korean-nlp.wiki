@@ -213,14 +213,14 @@ Note
 ## SCONJ: subordinating conjunction
 
 Kaist
-* `eps`: subordinate conjunction EM - (연구 하/xsv+)더라(도/jxc), (쉽/paa+)게/ecs
+* `ecs`: subordinate conjunction EM - (연구 하/xsv+)더라(도/jxc), (쉽/paa+)게/ecs
 * `ecc`: coordinate conjunction ending marker - (하)며, (않)고, (하면서)도
 
 Penn
 * `ECS`: coordiate, subordinate, adverbial ending - 고, 므로, 게, 다고, 라고
 
 Note
-* `ECS` = `eps` + `ecc`
+* `ECS` = `ecs` + `ecc`
 
 ## SYM: symbol
 
