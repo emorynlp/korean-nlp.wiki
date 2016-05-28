@@ -49,12 +49,14 @@ Notes
 Kaist
 * `mag`: general adverb - 그대로, 앞서, 한창
 * `mad`: demonstrative adverb - 이렇게, 그렇게, 아무리
+* `xsa`: adverb DS - (상당)히, (충분)히
 
 Penn
 * `ADV`: verbal or clausal adverb - 매우, 조용히, 제발
 
 Notes
 * `ADV` = `mag` and `mad`
+* `xsa`: concatenate and make it `ADV`
 
 ## AUX: Auxiliary Verb
 
@@ -70,22 +72,24 @@ Note
 ## CONJ: Coordinating Conjunction
 
 Kaist
-* `jaj`: conjunctive case particle - 와,과
+* `ecc`: coordinate conjunction ending marker - (하)며, (않)고, (하면서)도
+* `jcj`: conjunctive case particle - 와,과
 * `maj`: conjunctive adverb - 하지만, 한편, 그리고, 그러나
 
 Penn
 * `ADC`: conjunctive adverb - 그리고, 그러나, 및, 혹은
 * `PCJ`: conjunctive postposition - 와, 과, 하고
+* `ECS`: without subordinate
 
 Note
-* `jaj` = `PCJ`
+* `jcj` = `PCJ`
 * `maj` = `ADC`
 
 ## DET: determiner
 
 Kaist
 * `mmd`: demonstrative adnoun - 그, 이, 어느, 어떤, 그런
-* `pad`: demonstrative adjective - 이러하(ㄴ), 그러하(ㄴ), 그러하/PAD+ㄴ/etm; 그러한
+* `pad`: demonstrative adverbial - 이러하(ㄴ), 그러하(ㄴ), 그러하/PAD+ㄴ/etm; 그러한
 
 Penn
 * `DAN`-2: adnominal - 그, 그러한
@@ -139,28 +143,26 @@ Kaist
 * `ef`: final EM
 * `ep`: pre-final EM
 * `etm`: adnominalizing EM - (생각+하/xsv+)ㄹ
+* `ecx`: auxiliary conjunction EM - (생각하)지 (않았다), (해결하)려고(하다)
 * `etn`: nominalizing EM - (제시+하/xsv+)ㅁ/+(으로/jca)
 * `xp`: prefix
-* `xsm`: adjective DS - (가능)하(다)
 * `xsn`: noun DS - 님, 들...
+* `xsm`: adjective DS - (가능)하(다)
 * `xsv`: verb DS
 * `jxf`: final auxiliary - 요
-* `xsa`: adverb DS - (상당)히, (충분)히
-* `ecx`: auxiliary conjunction EM - (생각하)지 (않았다), (해결하)려고(하다)
 
 Penn
 * `EFN`: final ending - 는다, 니, 는지, 어라, 자, 구나
 * `EPF`: pre-final ending - 었, 시, 겠
 * `EAN`: adnominal ending - 는/ㄴ
+* `EAU`: auxiliary ending - 아, 게, 지, 고
 * `ENM`: nominal ending - 기, 음
 * `XPF`: prefix - 제, 각, 매
-* `XSJ`: adjectivization suffix - 스럽, 답, 하
 * `XSF`: suffix - 님, 들, 적
+* `XSJ`: adjectivization suffix - 스럽, 답, 하
 * `XSV`: verbalization suffix - 하, 되, 시키
-* `EAU`: auxiliary ending - 아, 게, 지, 고
 
 Note
-* `xsa`: concatenate and make it `ADV`
 * `jxf` = `요|만/PAU`
 * `EAU` = `ecx`
 
@@ -191,7 +193,6 @@ Note
 ## PUNCT: punctuation
 
 Kaist
-* `sd`: -
 * `sp`: , :
 * `sf`: . ? !
 * `sl`: left quote
@@ -214,7 +215,6 @@ Note
 
 Kaist
 * `ecs`: subordinate conjunction EM - (연구 하/xsv+)더라(도/jxc), (쉽/paa+)게/ecs
-* `ecc`: coordinate conjunction ending marker - (하)며, (않)고, (하면서)도
 
 Penn
 * `ECS`: coordiate, subordinate, adverbial ending - 고, 므로, 게, 다고, 라고
