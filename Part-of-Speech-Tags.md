@@ -43,6 +43,11 @@ Notes
 * `jxc` = `PAU|PAD` with lexicon
 * `jct` = `PAD`
 
+Maps
+* `PCA` = `jcc`, `jcs, `jco`, `icv`
+* `PAD` = `jca`, `jcr`, `jct`
+* `PAU` = `jxt`, `jxc` 
+
 
 ## ADV: Adverb
 
