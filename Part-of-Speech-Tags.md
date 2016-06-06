@@ -154,6 +154,7 @@ Kaist
 * `xsn`: noun DS - 님, 들...
 * `xsm`: adjective DS - (가능)하(다)
 * `xsv`: verb DS
+* `jp`: predicative marker - 이 : (때문)이(다), (이러한 것)이(다)
 * `jxf`: final auxiliary - 요
 
 Penn
@@ -166,6 +167,7 @@ Penn
 * `XSF`: suffix - 님, 들, 적
 * `XSJ`: adjectivization suffix - 스럽, 답, 하
 * `XSV`: verbalization suffix - 하, 되, 시키
+* `CO`: copula - 이
 
 Note
 * `jxf` = `요|만/PAU`
@@ -242,15 +244,12 @@ Note
 Kaist
 * `pvd`: demonstrative verb - 그러(기,기에,려면,면서,ㅁ으로서...)
 * `pvg`: general verb - 받(겠다), 떠나(다)
-* `jp`: predicative marker - 이 : (때문)이(다), (이러한 것)이(다)
 
 Penn
 * `VV`: verb - 가, 먹
-* `CO`: copula - 이
 
 Note
 * `VV` = `pvd` + `pvg`
-* `CO` = `jp`
 
 ## X: other
 
