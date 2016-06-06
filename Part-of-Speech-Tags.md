@@ -47,7 +47,7 @@ Maps
 * `PCA` = `jcc`, `jcs`, `jco`, `jcv`
 * `PAD` = `jca`, `jcr`, `jct`
 * `PAU` = `jxt`, `jxc` 
-
+* `PAN` = `jcm`
 
 ## ADV: Adverb
 
