@@ -169,7 +169,6 @@ Penn
 
 Note
 * `jxf` = `요|만/PAU`
-* `EAU` = `ecx`
 
 ## PRON: pronoun
 
