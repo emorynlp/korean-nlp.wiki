@@ -37,14 +37,14 @@ Notes
 * `jcs` = `PCA` with subject-tag
 * `jco` = `PCA` with lexicon or object-tag
 * `jcm` = `PAN`
-* `icv` = `PCA` with lexicon
+* `jcv` = `PCA` with lexicon
 * `jxt` = `PAU` with lexicon
 * `jcr` = `PAD` with lexicon
 * `jxc` = `PAU|PAD` with lexicon
 * `jct` = `PAD`
 
 Maps
-* `PCA` = `jcc`, `jcs, `jco`, `icv`
+* `PCA` = `jcc`, `jcs`, `jco`, `jcv`
 * `PAD` = `jca`, `jcr`, `jct`
 * `PAU` = `jxt`, `jxc` 
 
