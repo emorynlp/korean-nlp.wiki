@@ -1,5 +1,11 @@
 ## Coordination
 
+* `PCJ` : `conj`
+* `ECS` - find morphemes that make it `conj`
+
+
+
+
 ```
 m_coord.put(PTBTag.C_ADJP  , PatternUtils.createClosedORPattern("ADJP","JJ.*","VBN","VBG"));
 m_coord.put(PTBTag.C_ADVP  , PatternUtils.createClosedORPattern("ADVP","RB.*"));
@@ -82,4 +88,3 @@ Small clause?
                                                                    (NN period))))))))))))))
         (. .)))
 ```
-
