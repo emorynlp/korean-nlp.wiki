@@ -21,6 +21,8 @@ m_coord.put(PTBTag.C_WHADJP, PatternUtils.createClosedORPattern("JJ.*","VBN","VB
 m_coord.put(PTBTag.C_WHADVP, PatternUtils.createClosedORPattern("RB.*","WRB","IN"));
 ```
 
+Small clause?
+
 ## Open clausal subject
 
 ```
