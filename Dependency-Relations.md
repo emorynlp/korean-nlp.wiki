@@ -4,6 +4,7 @@
 * `ECS` - find morphemes that make it `conj`
  * `으며/ECS` - X -> X including 으며/ECS
  * `으나/ECS`, `지만/ECS`, `거나/ECS`
+ * `아니/VJ+라/ECS`
 
 
 
