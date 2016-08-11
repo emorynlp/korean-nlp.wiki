@@ -1,3 +1,9 @@
+## TODO
+* `acl`: clausal modifier of noun
+* `relcl`: relative clause modifier
+* `ccomp`: clausal complement
+* `xcomp`: open clausal complement
+
 ## Coordination
 
 * `PCJ` : `conj`
@@ -6,6 +12,7 @@
  * `으며/ECS` - X -> X including 으며/ECS
  * `으나/ECS`, `지만/ECS`, `거나/ECS`
  * `아니/VJ+라/ECS`
+* `VV -> VV VV`
 
 ```
 (S (NP-SBJ (S (WHNP-1 *op*)
