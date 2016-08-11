@@ -6,7 +6,28 @@
  * `으나/ECS`, `지만/ECS`, `거나/ECS`
  * `아니/VJ+라/ECS`
 
-
+```
+(S (NP-SBJ (S (WHNP-1 *op*)
+              (S (NP-SBJ *T*-1)
+                 (VP (NP-COMP (NP (NP 대한/NPR+상공회의소/NNC)
+                                  (NP 김상하/NPR
+                                      회장/NNC+의/PAN))
+                              (NP 후임/NNC+으로/PAD))
+                     (VV 추대/NNC+되/XSV+은/EAN))))
+           (NP 박용성/NPR
+               OB/NFW
+               맥주/NNC
+               회장/NNC+은/PAU))
+   (VP (NP (S (WHNP-2 *op*)
+              (S (NP-SBJ *T*-2)
+                 (VP (S (NP-SBJ 재계/NNC+뿐/PAU+만/PAU)
+                        (ADJP 아니/VJ+라/ECS))
+                     (VP (NP-COMP 체육계/NNC+까지/PAU)
+                         (VP (ADVP 널리/ADV)
+                             (VP (VV 알리/VV+어지/XSV+은/EAN)))))))
+           (NP 인물/NNC+이/CO+다/EFN)))
+   ./SFN)
+```
 
 ```
 m_coord.put(PTBTag.C_ADJP  , PatternUtils.createClosedORPattern("ADJP","JJ.*","VBN","VBG"));
