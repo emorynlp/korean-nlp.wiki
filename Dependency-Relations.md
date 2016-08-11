@@ -1,6 +1,7 @@
 ## Coordination
 
 * `PCJ` : `conj`
+* `ADC` : 그리고
 * `ECS` - find morphemes that make it `conj`
  * `으며/ECS` - X -> X including 으며/ECS
  * `으나/ECS`, `지만/ECS`, `거나/ECS`
