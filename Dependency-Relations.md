@@ -1,7 +1,7 @@
 ## TODO
 * `acl`: clausal modifier of noun
 * `relcl`: relative clause modifier
-     * Primarily marked by EAN: 
+     * Marked by EAN: 
         * VP ending in EAN
         * S node of the VP has a NP-SBJ trace which is coreferenced with WHNP 
         * Parent S to WHNP is the sister node to the **antecedent NP**
