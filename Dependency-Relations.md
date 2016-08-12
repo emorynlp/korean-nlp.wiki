@@ -169,7 +169,7 @@
                                                    (NP (NNC+PCA 질+을)))
                                            (VV (NNC+XSV+ECS 의심+하+게))))
                                (VV+EAN 하+는))))
-    * Prelim notes: `((이)라)고/PAD` ?
+    * Prelim notes: quotatives `((이)라)고/PAD` ?
 
     ```
 (S (NP-SBJ (NP (NNC+NNC+PAN 독자+성향+의))
@@ -197,7 +197,7 @@
                       (VV (NNC+XSV+EFN 생각+하+는다)))
     ```
 
-vs.
+        * vs. following look like nominal modification?
 
        (VP (NP-COMP (S (S (NP-SBJ (S (NP-SBJ (NNC+PCA 부채+이))
                                      (ADJP (NP-ADV (NNC+NNC+PAD 회사+자산+보다))
