@@ -169,7 +169,7 @@
                                                    (NP (NNC+PCA 질+을)))
                                            (VV (NNC+XSV+ECS 의심+하+게))))
                                (VV+EAN 하+는))))
-    * Prelim notes: `고/PAD` ?
+    * Prelim notes: `((이)라)고/PAD` ?
 
     ```
 (S (NP-SBJ (NP (NNC+NNC+PAN 독자+성향+의))
@@ -197,7 +197,42 @@
                       (VV (NNC+XSV+EFN 생각+하+는다)))
     ```
 
+vs.
 
+       (VP (NP-COMP (S (S (NP-SBJ (S (NP-SBJ (NNC+PCA 부채+이))
+                                     (ADJP (NP-ADV (NNC+NNC+PAD 회사+자산+보다))
+                                           (ADJP (VJ+EAN 많+다는))))
+                                  (NP (NP (NNC+PAN 채권단+의))
+                                      (NP (NNC+PCA 주장+이))))
+                          (VP (NP-OBJ (NNC+PCA 신빙성+을))
+                              (VV+EPF+ECS 얻+었+으며)))
+                       (S (NP-SBJ (NNC+XSF+PCA 회사+측+이))
+                          (VP (NP-OBJ (NNC 부채)
+                                      (NNC 지급)
+                                      (NNC+PCA 정지+을))
+                              (VV (NNC+XSV+EPF+ENM 요청+하+었+기)))))
+                    (NP (NNX+PAD 때문+이라고)))
+           (VV+EPF+EFN 밝히+었+다)))
+
+
+           (VP (NP-COMP (SLQ ")
+                        (S (NP-SBJ (NP (NP (NNC+NNC 재향+군인)
+                                           (NNC 회장))
+                                       (SCM ,)
+                                       (NP (NNC+NNC+NNC 중소기업+협동조합+중앙회)
+                                           (NNC+XSF+PAN 임원+들+의)))
+                                   (NP (NNC+PAU 입당+은)))
+                           (VP (VP (NP-COMP (NP (NNC+PCJ 법률+과))
+                                            (NP (NP (NNC 해당)
+                                                    (NNC+PAN 단체+의))
+                                                (NP (NNC+PAD 규정+에))))
+                                   (VP (ADVP (ADV 전혀))
+                                       (VP (VV (NNC+XSV+ECS 저촉+되+지)))))
+                               (VX+EAN 않+는)))
+                        (NP (NNX 것))
+                        (SRQ ")
+                        (PAD 이라고))
+               (VV+EPF+EFN 밝히+었+다))))
 
 
 
