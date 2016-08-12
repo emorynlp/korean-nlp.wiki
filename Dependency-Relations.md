@@ -2,10 +2,10 @@
 * `acl`: clausal modifier of noun
 * `relcl`: relative clause modifier
      * Primarily marked by EAN: 
-        * VV ending in EAN
-        * S node of the VV has a NP-SBJ trace which is coreferenced with WHNP 
+        * VP ending in EAN
+        * S node of the VP has a NP-SBJ trace which is coreferenced with WHNP 
         * Parent S to WHNP is the sister node to the **antecedent NP**
-        * "(S 나에게 주어지+`은/EAN`) (NP `모든 기득권을`) ..."
+        * "(S (VP 나에게 주어지+`은/EAN`)) (NP `모든 기득권을`) ..."  (redacting second S node for readability)
 
             ```
                  (VP (S-COMP (NP-SBJ (-NONE- *pro*))
@@ -19,8 +19,44 @@
                      (VV+EPF+EFN 하+었+다))))
             ```
 
-    * Exception: `을/EAN`+것이다
-        * "유럽의 다를 나라가 가세하+`을/EAN` 것이라고"
+        * "(S (VP 한반도 문제 관련 인터넷 사이트이+`은/EAN`)) (NP 킴소프트에)"
+
+                                (VP (NP-COMP (S (WHNP-1 (-NONE- *op*))
+                                                (S (NP-SBJ (-NONE- *T*-1))
+                                                   (VP (NP (NPR+NNC 한반도+문제)
+                                                           (NNC 관련)
+                                                           (NNC 인터넷)
+                                                           (NNC+CO+EAN 사이트+이+은)))))
+                                             (NP (NPR 킴소프트)
+                                                 (PRN ... )
+                                                 (PAD 에)))
+
+        * Here's one that's 2 levels deep: "(S (VP (S (VP 최근 대북 의약품 지월을 확대하고 `있+는/EAN`))) (NP 재미교포 `단체이+은/EAN`))) (NP 국제전략화해연구소 ISR은) ..."
+
+            ```
+           (S (WHNP-2 (-NONE- *op*))
+              (S (NP-SBJ (-NONE- *T*-2))
+                 (VP (NP (S (WHNP-1 (-NONE- *op*))
+                            (S (NP-SBJ (-NONE- *T*-1))
+                               (VP (VP (NP-ADV (NNC 최근))
+                                       (VP (NP-OBJ (XPF+NPR 대+북)
+                                                   (NNC 의약품)
+                                                   (NNC+PCA 지원+을))
+                                           (VV (NNC+XSV+ECS 확대+하+고))))
+                                   (VX+EAN 있+는))))
+                         (NP (NNC+NNC 재미+교포)
+                             (NNC+CO+EAN 단체+이+은))))))
+           (NP (NNC+NNC+NNC+NNC 국제+전략+화해+연구소)
+               (PRN (SLQ -LRB-)
+                    (NP (NFW ISR))
+                    (SRQ -RRB-))
+               (PAU 은)))
+            ```
+
+    * Prospective EANs: We likely need to handle these differently
+        * `을/EAN` 것이다
+            * I'm supposing EAN presumably modifies `것`. But this no longer looks like your traditional relative clause modification. 
+            * "유럽의 다를 나라가 가세하+`을/EAN` 것이라고"
 
             ```
              (S (NP-SBJ (NP (NPR+PAN 유럽+의))
@@ -30,6 +66,72 @@
                         (VV (NNC+XSV+EAN 가세+하+을)))
                     (VX (NNX+CO+EFN+PAD 것+이+라+고)))))
             ```
+        * Here's another one: `을/EAN` 수 있다
+            * Note there are 2 EANs here, I'm referring to the first one. 
+
+            ```
+                             (NP (S (NP-SBJ (-NONE- *pro*))
+                                    (VP (VP (NP-OBJ (NP (NPR+NNC+PAN 대우+증권+의))
+                                                    (NP (NNC+PCA 가치+을)))
+                                            (VV (NNC+XSV+EAN 극대화+시키+을)))
+                                        (VX (NNX 수)
+                                            (VJ+EAN 있+는))))
+                                 (NP (NNC+PCA 방안+이))))
+            ```
+
+    * ADJP and EAN
+        * Here's a very simple example of relative clause that would otherwise be translated into English as and adjective or adjectival phrase. Unlike the prototypical case, ADJP takes the place of VP:
+
+                           (VP (VP (NP-OBJ (S (WHNP-1 (-NONE- *op*))
+                                              (S (NP-SBJ (-NONE- *T*-1))
+                                                 (ADJP (VJ (NNC+XSJ+EAN 가난+하+은)))))
+                                           (NP (NNC 국가)
+                                               (NNC+PCA 이미지+을)))
+
+        * Here's a little more elaborate example
+
+                        (VP (NP-ADV (S (WHNP-3 (-NONE- *op*))
+                                       (S (NP-SBJ (-NONE- *T*-3))
+                                          (ADJP (NP-ADV (NP (NNC+PAN 항공기+의))
+                                                        (NP (S (WHNP-2 (-NONE- *op*))
+                                                               (S (NP-SBJ (-NONE- *T*-2))
+                                                                  (VP (NP (NNC+XSF+CO+EAN 일반+적+이+은)))))
+                                                            (NP (NNC 비행)
+                                                                (NNC+PAD 고도+보다))))
+                                                (ADJP (VJ+EAN 높+은)))))
+                                    (NP (NNC+PAD 고도+에서)))
+
+    * Misc Exceptions: 
+        * Some are just missing the trace and WHNP elements, e.g., 
+
+                                     (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
+                                                            (VP (ADVP (ADV 서로))
+                                                                (ADVP (ADV (VJ (NNC+XSJ+ECS 동등+하+게))))
+                                                                (VP (VV (NNC+XSV+EAN 인정+하+는)))))
+                                                         (NP (NNC+PAD 속+에서)))
+
+        * You have to break through at least one S node before getting to the S node that modifies the antecedent. Though, this following might be an annotation error (?):
+
+        ```
+           (VP (NP (S (WHNP-2 (-NONE- *op*))
+                           (S (NP-ADV (NNC 작년)
+                                      (NNU 12)
+                                      (NNX 월))
+                              (S (NP-SBJ (NFW+PCA ISR+이))
+                                 (VP (S (NP-SBJ (-NONE- *pro*))
+                                        (VP (NP-OBJ (NPR+PCA 남포항+을))
+                                            (VV+ECS 통하+어)))
+                                     (VP (NP-COMP (NPR+PAD 북한+에))
+                                         (NP-OBJ (-NONE- *T*-2))
+                                         (VV+EAN 보내+은))))))
+                        (NP (NP (NNU 20)
+                                (NNX+XSF 피트+짜리)
+                                (NNC 컨테이너)
+                                (NNU 한)
+                                (NNX 개)
+                                (NNC+PAN 분량+의))
+                            (NP (NNC+NNC+PAD 필수+의약품+으로))))))
+        ```
 
 
 * `ccomp`: clausal complement
