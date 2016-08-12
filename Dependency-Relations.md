@@ -53,8 +53,8 @@
                (PAU 은)))
             ```
 
-    * Prospective EANs: 
-        * For the most part, prospective `을/EAN`s also work the same way:
+    * Retrospective & Prospective EANs: 
+        * For the most part, prospective `을/EAN`s and retrospective `던/EAN` also work the same way:
 
                           (NP-SBJ (S (WHNP-2 (-NONE- *op*))
                                      (S (NP-SBJ (-NONE- *pro*))
@@ -63,6 +63,15 @@
                                                 (VV+EAN 하+을)))))
                                   (NP (NNC+PCA 말+이)))
  
+            ```
+              (S (WHNP-1 (-NONE- *op*))
+                 (S (NP-SBJ (-NONE- *T*-1))
+                    (VP (NP-COMP (NNC+NNC+NNC+PAD 첨단+기술+주+에))
+                        (VV+EPF+EAN 몰리+었+던))))
+              (NP (NNC+PCA 자금+이)))
+            ```
+
+
         * Exception: `을/EAN` 것이다
             * I'm supposing EAN presumably modifies `것`. But this no longer looks like your traditional relative clause modification. 
             * "유럽의 다를 나라가 가세하+`을/EAN` 것이라고"
