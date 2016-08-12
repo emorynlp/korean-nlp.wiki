@@ -151,7 +151,7 @@
                             (NP (NNC+NNC+PAD 필수+의약품+으로))))))
         ```
 
-
+* `advcl`: adverbial clause modifier
 * `ccomp`: clausal complement
 * `xcomp`: open clausal complement
 
