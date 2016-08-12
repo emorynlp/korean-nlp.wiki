@@ -169,16 +169,6 @@
     * Prelim notes: `고/PAD` ?
 
 ```
-...
-                     (VP (VP (VP (VV (NNC+XSV+EAN 확정+되+을)))
-                             (VX (NNX 수)
-                                 (VJ+EAN 있+을)))
-                         (VX (NNX+CO+EFN+PAD 것+이+라+고))))))
-       (VV+EPF+EFN 밝히+었+다))
-   (SFN .))
-```
-
-```
 (S (NP-SBJ (NP (NNC+NNC+PAN 독자+성향+의))
            (NP (NNC 라디오)
                (NNC+XSF+PAU 방송+들+은)))
