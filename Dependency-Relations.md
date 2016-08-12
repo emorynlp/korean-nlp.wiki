@@ -1,5 +1,8 @@
 ## TODO
 * `acl`: clausal modifier of noun
+
+    * does korean require a `relcl` subdivision?
+
 * `relcl`: relative clause modifier
      * Marked by EAN: 
         * VP ending in EAN
