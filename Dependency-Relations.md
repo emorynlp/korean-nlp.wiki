@@ -1,6 +1,37 @@
 ## TODO
 * `acl`: clausal modifier of noun
 * `relcl`: relative clause modifier
+     * Primarily marked by EAN: 
+        * VV ending in EAN
+        * S node of the VV has a NP-SBJ trace which is coreferenced with WHNP 
+        * Parent S to WHNP is the sister node to the **antecedent NP**
+        * "(S 나에게 주어지+`은/EAN`) (NP `모든 기득권을`) ..."
+
+            ```
+                 (VP (S-COMP (NP-SBJ (-NONE- *pro*))
+                             (VP (NP-OBJ (S (WHNP-3 (-NONE- *op*))
+                                            (S (NP-SBJ (-NONE- *T*-3))
+                                               (VP (NP-COMP (NPN+PAD 나+에게))
+                                                   (VV (VV+XSV+EAN 주+어지+은)))))
+                                         (NP (DAN 모든)
+                                             (NNC+PCA 기득권+을)))
+                                 (VV+ENM+PAD 버리+기+으로)))
+                     (VV+EPF+EFN 하+었+다))))
+            ```
+
+    * Exception: `을/EAN`+것이다
+        * "유럽의 다를 나라가 가세하+`을/EAN` 것이라고"
+
+            ```
+             (S (NP-SBJ (NP (NPR+PAN 유럽+의))
+                        (NP (DAN 다른)
+                            (NNC+PCA 나라+이)))
+                (VP (VP (NP-COMP (-NONE- *T*-1))
+                        (VV (NNC+XSV+EAN 가세+하+을)))
+                    (VX (NNX+CO+EFN+PAD 것+이+라+고)))))
+            ```
+
+
 * `ccomp`: clausal complement
 * `xcomp`: open clausal complement
 
