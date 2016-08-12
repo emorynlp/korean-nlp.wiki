@@ -194,7 +194,9 @@
 ```
 
 ```
-...
+                  (VP (S-COMP (NP-SBJ (DAN 이같은)
+                                      (NNC+PAU 만남+은))
+                                   ...
                                   (VP (NP (S (WHNP-1 (-NONE- *op*))
                                              (S (NP-SBJ (-NONE- *T*-1))
                                                 (ADJP (VJ+EAN 적절하+은))))
