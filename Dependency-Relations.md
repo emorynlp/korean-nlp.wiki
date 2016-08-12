@@ -153,7 +153,62 @@
 
 * `advcl`: adverbial clause modifier
 * `ccomp`: clausal complement
+
+    * Prelim notes: ECS: 
+
+                           (VP (S-COMP (NP-SBJ (-NONE- *pro*))
+                                       (VP (NP-OBJ (NP (NNC+XSF 용접+용)
+                                                           (NNC 고글)
+                                                           (PRN (SLQ -LRB-)
+                                                                (NNC 보안경)
+                                                                (SRQ -RRB-))
+                                                           (PAN 의))
+                                                   (NP (NNC+PCA 질+을)))
+                                           (VV (NNC+XSV+ECS 의심+하+게))))
+                               (VV+EAN 하+는))))
+    * Prelim notes: `고/PAD` ?
+
+```
+...
+                     (VP (VP (VP (VV (NNC+XSV+EAN 확정+되+을)))
+                             (VX (NNX 수)
+                                 (VJ+EAN 있+을)))
+                         (VX (NNX+CO+EFN+PAD 것+이+라+고))))))
+       (VV+EPF+EFN 밝히+었+다))
+   (SFN .))
+```
+
+```
+(S (NP-SBJ (NP (NNC+NNC+PAN 독자+성향+의))
+           (NP (NNC 라디오)
+               (NNC+XSF+PAU 방송+들+은)))
+   (VP (S-COMP (NP-SBJ (NPR 와데)
+                       (NNC+PCA 당수+이))
+               (VP (NP-OBJ (NP (NNU 60)
+                               (NNX 퍼센트)
+                               (NNC+PAN 이상+의))
+                           (NP (NNC+PCA 지지율+을)))
+                   (VV (NNC+XSV+EPF+EFN+PAD 확보+하+었+다+고))))
+       (VV+EPF+EFN 말하+었+다))
+   (SFN .))
+```
+
+```
+...
+                                  (VP (NP (S (WHNP-1 (-NONE- *op*))
+                                             (S (NP-SBJ (-NONE- *T*-1))
+                                                (ADJP (VJ+EAN 적절하+은))))
+                                          (NP (NNC+CO+EFN+PAD 행동+이+라+고))))))
+                      (VV (NNC+XSV+EFN 생각+하+는다)))
+```
+
+
+
+
+
+
 * `xcomp`: open clausal complement
+    
 
 ## Coordination
 
