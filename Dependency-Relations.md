@@ -171,7 +171,7 @@
                                (VV+EAN 하+는))))
     * Prelim notes: `고/PAD` ?
 
-```
+    ```
 (S (NP-SBJ (NP (NNC+NNC+PAN 독자+성향+의))
            (NP (NNC 라디오)
                (NNC+XSF+PAU 방송+들+은)))
@@ -184,9 +184,9 @@
                    (VV (NNC+XSV+EPF+EFN+PAD 확보+하+었+다+고))))
        (VV+EPF+EFN 말하+었+다))
    (SFN .))
-```
+    ```
 
-```
+    ```
                   (VP (S-COMP (NP-SBJ (DAN 이같은)
                                       (NNC+PAU 만남+은))
                                    ...
@@ -195,7 +195,7 @@
                                                 (ADJP (VJ+EAN 적절하+은))))
                                           (NP (NNC+CO+EFN+PAD 행동+이+라+고))))))
                       (VV (NNC+XSV+EFN 생각+하+는다)))
-```
+    ```
 
 
 
