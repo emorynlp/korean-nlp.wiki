@@ -1,7 +1,11 @@
 ## TODO
 * `acl`: clausal modifier of noun
 
-    * does korean require a `relcl` subdivision?
+                                     (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
+                                                            (VP (ADVP (ADV 서로))
+                                                                (ADVP (ADV (VJ (NNC+XSJ+ECS 동등+하+게))))
+                                                                (VP (VV (NNC+XSV+EAN 인정+하+는)))))
+                                                         (NP (NNC+PAD 속+에서)))
 
 * `relcl`: relative clause modifier
      * Marked by EAN: 
@@ -123,13 +127,6 @@
                                     (NP (NNC+PAD 고도+에서)))
 
     * Misc Exceptions: 
-        * Some are just missing the trace and WHNP elements, e.g., 
-
-                                     (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
-                                                            (VP (ADVP (ADV 서로))
-                                                                (ADVP (ADV (VJ (NNC+XSJ+ECS 동등+하+게))))
-                                                                (VP (VV (NNC+XSV+EAN 인정+하+는)))))
-                                                         (NP (NNC+PAD 속+에서)))
 
         * You have to break through at least one S node before getting to the S node that modifies the antecedent. Though, this following might be an annotation error (?):
 
