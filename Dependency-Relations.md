@@ -153,6 +153,7 @@
         ```
 
 * `advcl`: adverbial clause modifier
+ * take a list  of `ECS`.
 * `ccomp`: clausal complement
 
     * Prelim notes: ECS: 
