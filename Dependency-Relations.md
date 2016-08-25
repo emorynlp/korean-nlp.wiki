@@ -154,6 +154,7 @@
 
 * `advcl`: adverbial clause modifier
  * take a list  of `ECS`.
+* `appos`: no deterministic so don't worry about it.
 * `ccomp`: clausal complement
 
     * Prelim notes: ECS: 
