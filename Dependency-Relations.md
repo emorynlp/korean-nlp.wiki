@@ -1,12 +1,12 @@
 ## TODO
 * `acl`: clausal modifier of noun
-
+    ```
                                      (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
                                                             (VP (ADVP (ADV 서로))
                                                                 (ADVP (ADV (VJ (NNC+XSJ+ECS 동등+하+게))))
                                                                 (VP (VV (NNC+XSV+EAN 인정+하+는)))))
                                                          (NP (NNC+PAD 속+에서)))
-
+    ```
 * `relcl`: relative clause modifier
      * Marked by EAN: 
         * VP ending in EAN
