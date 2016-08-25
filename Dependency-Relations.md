@@ -1,5 +1,6 @@
 ## TODO
 * `acl`: clausal modifier of noun
+ * Any constituent that is not S but modifying a noun phrase.
 
                            (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
                                                   (VP (ADVP (ADV 서로))
