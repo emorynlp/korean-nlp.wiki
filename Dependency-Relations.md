@@ -159,7 +159,7 @@
                             (NP (NNC+NNC+PAD 필수+의약품+으로))))))
         ```
 
-* `ccomp`: clausal complement
+* `ccomp`: clausal complement (if S clause is a sister of V, S-COMP, if topicalized clauses are indicated by traces)
 
     * Prelim notes: ECS: 
 
