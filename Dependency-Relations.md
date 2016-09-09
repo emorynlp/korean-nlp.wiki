@@ -1,4 +1,11 @@
-## ACL: clausal modifier of noun
+## DISCUSSED/DECIDED 
+* `advcl`: adverbial clause modifier
+ * take a list  of `ECS`.
+* `appos`: no deterministic so don't worry about it.
+
+
+## TODO
+* ACL: clausal modifier of noun
 * Any constituent that is not S but modifying a noun phrase.
 
                            (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
@@ -8,7 +15,6 @@
                                                (NP (NNC+PAD 속+에서)))
 
 
-## TODO
 * `relcl`: relative clause modifier
      * Marked by EAN: 
         * VP ending in EAN
@@ -153,9 +159,6 @@
                             (NP (NNC+NNC+PAD 필수+의약품+으로))))))
         ```
 
-* `advcl`: adverbial clause modifier
- * take a list  of `ECS`.
-* `appos`: no deterministic so don't worry about it.
 * `ccomp`: clausal complement
 
     * Prelim notes: ECS: 
