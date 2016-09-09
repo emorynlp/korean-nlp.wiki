@@ -1,11 +1,13 @@
 ## ACL: clausal modifier of noun
- * Any constituent that is not S but modifying a noun phrase.
+* Any constituent that is not S but modifying a noun phrase.
 
                            (VP (S-COMP (NP-ADV (S (NP-SBJ (NNC+PCA 양측+이))
                                                   (VP (ADVP (ADV 서로))
                                                       (ADVP (ADV (VJ (NNC+XSJ+ECS 동등+하+게))))
                                                       (VP (VV (NNC+XSV+EAN 인정+하+는)))))
                                                (NP (NNC+PAD 속+에서)))
+
+
 ## TODO
 * `relcl`: relative clause modifier
      * Marked by EAN: 
