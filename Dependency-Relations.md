@@ -359,3 +359,36 @@ Small clause?
                                                                    (NN period))))))))))))))
         (. .)))
 ```
+
+* `csubj` - S-SBJ
+```
+(S (S-SBJ (NP-SBJ pro)
+                         (VP (VP (NP-OBJ 미국/NPR+을/PCA)
+                                 (VP (NP-ADV 사전/NNC)
+                                     (VP (VV 방문/NNC+하/XSV+을/EAN))))
+                             (VX 것/NNX+이/CO+은지/EFN+은/PAU)))
+                  (VP (VP (VV 확인/NNC+되/XSV+지/ECS))
+                      않/VX+는다/EFN+고/PAD)))
+       밝히/VV+었/EPF+다/EFN)
+   ./SFN)
+```
+* `nsubj` - S-SBJ
+* `nsubjpass` - 토끼가 사자에게 먹혔다
+```
+(VP 붙잡히/VV+지/ECS))
+사로잡히/VV+은/EAN))
+```
+
+* `det` - `DAN` (except for adnominal, merge with `predet`)
+* `discourse` - `INTJ`
+* `dobj` - `OBJ`
+* `expl` - we do not have one
+* `foreign` - `NFW`
+* `goeswith` - separated morphemes or symbols
+* `iobj` - do not exist
+* `list` - `LST`
+* `mark` - (NP: 피츠버그가 춥다는 "것"을) 알았다 (S: 피츠버그가 춥다"고") 말했다 "고" can be a mark
+* `mwe` - think it later
+* `name` - think it later
+* `neg` - 안/ADV, 않/VX, 않/VJ
+* `nmod` - (NP-COMP 중국/NPR+으로부터/PAD)
