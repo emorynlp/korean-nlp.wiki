@@ -392,3 +392,12 @@ Small clause?
 * `name` - think it later
 * `neg` - 안/ADV, 않/VX, 않/VJ
 * `nmod` - (NP-COMP 중국/NPR+으로부터/PAD)
+* `npmod` - `NP-ADV`
+* `poss` - `의/PAN`
+* `nummod` - `NU`
+* `parataxis` : (S (S ) (S ))
+* `punct`: POS tags
+* `remnant`: not annotated
+* `reparandum`: not annotated
+* `root`: trivial
+* `vocative`: `PCA`
